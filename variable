@@ -1,0 +1,9 @@
+name = "sarika"
+age = 18
+age2 = age
+print ("name")
+print (name)
+print (age)
+print ("my name is : ",name)
+print ("my age is : ",age)
+print (age2)
