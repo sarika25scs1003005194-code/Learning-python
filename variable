@@ -9,3 +9,7 @@ print ("my age is : ",age)
 print (age2)
 print (type(age))
 print (type(name))
+old = False
+a = None
+print (type(a))
+print (type(old))
