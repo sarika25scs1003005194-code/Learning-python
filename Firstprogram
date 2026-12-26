@@ -1,1 +1,6 @@
 print ("Hello")
+print("my name is sarika")
+print("my age is 18")
+print("my name is sarika","my age is 20")
+print(18)
+print(5+6)
