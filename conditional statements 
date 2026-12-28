@@ -1,0 +1,21 @@
+# if-elif-else
+
+Light = "green"
+if(Light == "red"):
+print ("stop")
+elif(Light == "green"):
+print ("go")
+elif(Light == "yellow"):
+print ("look")
+else:
+print("light is broken") #else doesn't check statement 
+
+
+Light = "green"
+if(Light == "red"):
+print ("stop")
+if(Light == "green"): #if will run both statements of correct 
+print ("go")
+elif(Light == "yellow"):
+print ("look")
+
