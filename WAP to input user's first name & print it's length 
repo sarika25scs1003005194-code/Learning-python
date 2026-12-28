@@ -1,0 +1,3 @@
+Name = input ("enter you name :")
+Print(name)
+Print(len(name))
